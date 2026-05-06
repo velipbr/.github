@@ -12,7 +12,7 @@ We build the infrastructure that contact centers use to talk to their customers 
 
 ## Get started
 
-- [API documentation](https://github.com/velipbr/velip-docs) — every endpoint of the public REST API, with auth, errors, and request/response examples. Hosted version: [docs.velip.com.br](https://docs.velip.com.br).
+- [API documentation](https://github.com/velipbr/velip-docs) — public REST API manual (Markdown; start at [`docs/introduction.md`](https://github.com/velipbr/velip-docs/blob/main/docs/introduction.md) or the [v2 index](https://github.com/velipbr/velip-docs/blob/main/docs/api/v2/README.md)).
 - [velip.com.br](https://www.velip.com.br) — product, pricing, and contact.
 
 ## Tech stack
